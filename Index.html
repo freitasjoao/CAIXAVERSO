@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Protótipo educacional inspirado na Caixa Econômica Federal, com informações sobre produtos, serviços e benefícios.">
+  <meta name="keywords" content="Caixa, banco, serviços financeiros, empréstimos, investimentos, benefícios sociais, conta digital">
+  <meta name="author" content="Joao Vitor de Freitas Vasconcelos">
+  <title>Projeto CAIXAVERSO</title>
+  <link rel="stylesheet" href="Style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+ <header>
+  <div class="container header-container">
+    <div class="logo-area">
+      <img src="logo-caixa.png" alt="Logo da Caixa" class="logo">
+      <span class="logo-text">Caixa Econômica Federal</span>
+    </div>
+    <nav>
+      <ul class="nav-list">
+        <li><a href="#home">Início</a></li>
+        <li><a href="#catalogo">Produtos</a></li>
+        <li><a href="#taxas">Taxas</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+
+
+  <main>
+    <section id="home" class="home-section">
+        <div class="home-content">
+        <img src="logoHomeCaixa.webp" alt="Logo da Caixa" class="home-logo">
+        <h1 class="home-text">
+            Quem tem conta na Caixa pode contar com financiamento rápido, fácil e sem burocracia.
+        </h1> 
+        </div>
+
+
+    </section>
+
+    <section id="catalogo" class="catalogo-section">
+  <h2>Produtos e Serviços</h2>
+  <div class="card-container">
+    <div class="card" data-produto="conta">
+      <h3>Abertura de Conta</h3>
+      <p>Permite movimentar dinheiro, fazer pagamentos, transferências e receber salários ou benefícios.</p>
+    </div>
+    <div class="card" data-produto="emprestimos">
+      <h3>Empréstimos e Financiamentos</h3>
+      <p>Crédito pessoal, consignado, habitacional e para veículos.</p>
+    </div>
+    <div class="card" data-produto="cartoes">
+      <h3>Cartões de Débito e Crédito</h3>
+      <p>Compras à vista ou parceladas, com ou sem anuidade.</p>
+    </div>
+    <div class="card" data-produto="investimentos">
+      <h3>Investimentos</h3>
+      <p>Poupança, CDB, LCI/LCA e Fundos para diferentes perfis.</p>
+    </div>
+    <div class="card" data-produto="seguros">
+      <h3>Seguros</h3>
+      <p>Vida, Residencial, Auto e Prestamista.</p>
+    </div>
+    <div class="card" data-produto="previdencia">
+      <h3>Previdência Privada</h3>
+      <p>Planos de aposentadoria complementar com benefícios fiscais.</p>
+    </div>
+    <div class="card" data-produto="pagamentos">
+      <h3>Pagamentos e Recebimentos</h3>
+      <p>Contas, boletos, tributos, recarga de celular e salários.</p>
+    </div>
+    <div class="card" data-produto="beneficios">
+      <h3>Atendimento de Benefícios Sociais</h3>
+      <p>Bolsa Família, FGTS, Seguro-Desemprego, PIS, INSS, Auxílio Gás e mais.</p>
+    </div>
+  </div>
+</section>
+
+<section id="taxas" class="taxas-section">
+  <h2>Tabela de Taxas - Empréstimo Pessoal (Pessoa Física)</h2>
+  <div class="tabela-container">
+    <table>
+      <thead>
+        <tr>
+          <th>Mês (ano/mês)</th>
+          <th>Caixa – Empréstimo Pessoal</th>
+          <th>Caixa – Cheque Especial</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Fevereiro/2025</td>
+          <td>6,29 % ao mês</td>
+          <td>8,00 % ao mês</td>
+        </tr>
+        <tr>
+          <td>Abril/2025</td>
+          <td>6,60 % ao mês</td>
+          <td>8,00 % ao mês</td>
+        </tr>
+        <tr>
+          <td>Maio/2025</td>
+          <td>6,86 % ao mês</td>
+          <td>8,00 % ao mês</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  
+  <!-- Nova Calculadora de Empréstimos -->
+  <div class="calculadora-container">
+    <h3>Simulador Financeiro</h3>
+    <p>Use as taxas da tabela acima para simular empréstimos ou cheque especial:</p>
+    
+    <div class="calculadora-form">
+      <div class="input-group">
+        <label for="valor-emprestimo">Valor (R$):</label>
+        <input type="number" id="valor-emprestimo" placeholder="Ex: 10000" min="100" step="100">
+      </div>
+      
+      <div class="input-group">
+        <label for="taxa-juros">Taxa de Juros (% ao mês):</label>
+        <select id="taxa-juros">
+          <option value="">Selecione uma taxa</option>
+          <option value="6.29" data-tipo="emprestimo">6,29% - Empréstimo Pessoal (Fev/2025)</option>
+          <option value="6.60" data-tipo="emprestimo">6,60% - Empréstimo Pessoal (Abr/2025)</option>
+          <option value="6.86" data-tipo="emprestimo">6,86% - Empréstimo Pessoal (Mai/2025)</option>
+          <option value="8.00" data-tipo="cheque-especial">8,00% - Cheque Especial</option>
+        </select>
+      </div>
+      
+      <div class="input-group" id="prazo-group">
+        <label for="prazo-meses">Prazo (meses):</label>
+        <input type="number" id="prazo-meses" placeholder="Ex: 12" min="1" max="60">
+      </div>
+      
+      <div class="input-group" id="dias-group" style="display: none;">
+        <label for="dias-utilizacao">Dias de utilização:</label>
+        <input type="number" id="dias-utilizacao" placeholder="Ex: 30" min="1" max="365">
+      </div>
+      
+      <button id="calcular-emprestimo" class="btn-calcular">Calcular</button>
+      
+      <div id="resultado-emprestimo" class="resultado-container" style="display: none;">
+        <h4 id="titulo-resultado">Resultado da Simulação:</h4>
+        <div class="resultado-item" id="item-total">
+          <span class="label" id="label-total">Valor Total a Pagar:</span>
+          <span id="valor-total" class="valor"></span>
+        </div>
+        <div class="resultado-item" id="item-parcela">
+          <span class="label" id="label-parcela">Valor da Parcela:</span>
+          <span id="valor-parcela" class="valor"></span>
+        </div>
+        <div class="resultado-item">
+          <span class="label">Total de Juros:</span>
+          <span id="total-juros" class="valor"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contato" class="contato-section">
+  <h2>Fale Conosco</h2>
+  <p>Tem alguma dúvida, sugestão ou feedback? Fique à vontade para nos enviar sua mensagem através do formulário abaixo.
+     Sua opinião é muito importante para nós!</p>
+  <form action="https://httpbin.org/post" method="POST" target="_blank" class="formulario-contato" id="form-contato">
+    <div class="input-container">
+      <label for="nome">Nome:</label>
+      <input type="text" id="nome" name="nome" required minlength="2" maxlength="50">
+      <span class="validation-icon" id="nome-icon"></span>
+      <div class="feedback-message" id="nome-feedback"></div>
+    </div>
+
+    <div class="input-container">
+      <label for="email">E-mail:</label>
+      <input type="email" id="email" name="email" required>
+      <span class="validation-icon" id="email-icon"></span>
+      <div class="feedback-message" id="email-feedback"></div>
+    </div>
+
+    <div class="input-container">
+      <label for="mensagem">Mensagem:</label>
+      <textarea id="mensagem" name="mensagem" rows="5" required minlength="10" maxlength="500"></textarea>
+      <div class="char-counter" id="mensagem-counter">0/500 caracteres</div>
+      <div class="feedback-message" id="mensagem-feedback"></div>
+    </div>
+
+    <button type="submit" class="btn-submit" id="btn-enviar">Enviar Mensagem</button>
+  </form>
+</section>
+
+  </main>
+
+  <!-- Modal para Detalhes dos Produtos -->
+  <div id="modal-produto" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 id="modal-titulo">Título do Produto</h3>
+        <span class="modal-close" id="modal-close">&times;</span>
+      </div>
+      <div class="modal-body">
+        <div class="modal-icon">
+          <span id="modal-icone">🏦</span>
+        </div>
+        <p id="modal-descricao">Descrição detalhada do produto</p>
+        <div class="modal-detalhes">
+          <h4>Características:</h4>
+          <ul id="modal-caracteristicas">
+            <li>Característica 1</li>
+            <li>Característica 2</li>
+          </ul>
+          <h4>Documentos necessários:</h4>
+          <ul id="modal-documentos">
+            <li>Documento 1</li>
+            <li>Documento 2</li>
+          </ul>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn-modal-fechar" id="btn-modal-fechar">Fechar</button>
+        <button class="btn-modal-contato">Solicitar Informações</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+  <div class="footer-container">
+    <p>&copy; 2025 CAIXAVERSO. Todos os direitos reservados.</p>
+    <nav class="footer-nav">
+      <a href="#home">Início</a>
+      <a href="#catalogo">Produtos</a>
+      <a href="#taxas">Taxas</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </div>
+</footer>
+
+
+
+</body>
+</html>

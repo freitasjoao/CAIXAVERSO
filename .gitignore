@@ -1,0 +1,20 @@
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Arquivos temporários
+*.tmp
+*.temp
+*.log
+
+# Diretórios de node (caso use no futuro)
+node_modules/
+npm-debug.log*
+
+# Arquivos do VS Code (opcional)
+.vscode/
+*.code-workspace
+
+# Arquivos de backup
+*.bak
+*.backup
